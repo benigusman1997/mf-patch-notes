@@ -11,10 +11,10 @@ import { join } from "node:path";
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const MAX_CHARS = 160;
 
-// A release note for the human body: the hiccup cure that never worked.
+// v2: a release note for ageing knees: the fix, the known issue, the ticket status.
 const ENTRY =
-  "Human v2.4.1: Deprecated 'sudden scare' as a hiccup fix. It never worked. " +
-  "We kept it for 600 years because QA enjoyed watching.";
+  "v37.0.2: Fixed a bug where knees announced every stair. Known issue: user now " +
+  "makes the noise manually when sitting down. Marked 'working as intended.'";
 
 function fail(message: string): never {
   console.error("entry.txt rejected: " + message);
