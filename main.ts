@@ -13,8 +13,8 @@ const MAX_CHARS = 160;
 
 // v2: a release note for ageing knees: the fix, the known issue, the ticket status.
 const ENTRY =
-  "v37.0.2: Fixed a bug where knees announced every stair. Known issue: user now " +
-  "makes the noise manually when sitting down. Marked 'working as intended.'";
+  "v41.3: Fixed back making a noise when user stands. Regression: user now says " +
+  "'right' before leaving any room. Cannot reproduce in anyone under 30.";
 
 function fail(message: string): never {
   console.error("entry.txt rejected: " + message);
